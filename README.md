@@ -9,21 +9,23 @@ One newspaper front page summing up Saturday 5 December 2026: **50 stories,
   military firing-squad execution since WWII); Iran claims a US F-16 shot
   down the jet lost near the Strait of Hormuz, and Washington opens a
   friendly-fire probe.
-- **War & security:** Russian missiles hit Kyiv and the Dnipro dam; 42 held
-  in a Ukraine-Poland sabotage probe; the Reko Diq mine attack in Pakistan;
-  Saudi Arabia's military response to the Houthis; a tanker attacked near
-  Fujairah; Gaza's flooded displacement camps.
+- **War & security:** Russian attacks kill at least 12 across Ukraine; 29
+  civilians return from occupied territory; the Reko Diq mine attack in
+  Pakistan ends the same day; Saudi Arabia's military response to the
+  Houthis; a tanker attacked near Fujairah; Gaza's flooded displacement
+  camps (40,000 shelters damaged since November).
 - **Politics & courts:** Mangione asks a judge for no more than 25 years;
   Waltz named press secretary; Brazil's court weighing the Bolsonaro
   sentencing law; the Gambia votes; Belgium's coalition on the edge; the
-  AfD eyeing a first state premier; France halving Russian tourist visas.
+  AfD eyeing a first state premier; France halving Russian tourist visas;
+  Canada's Mark Carney to receive the Charlemagne Prize.
 - **Science & tech:** Tianwen-2 samples asteroid Kamo'oalewa (smallest body
-  ever sampled); Alibaba's Qwen4 ships with 1M-token context; Cloudflare
-  begins its post-quantum migration.
-- **Markets & sport strips:** Dow 50,761 -0.8%, S&P 7,297 -1.5%, Nasdaq
-  -2.4%, TSMC denies a new $100bn, WEF offers Lagarde its chair; Chelsea
-  3-0 Liverpool, Man Utd 3-1 Coventry, Villa 3-3 Palace, Brentford 1-1
-  Man City, Leeds 2-1 Ipswich, Barça 4-1 Celta.
+  ever sampled); Anthropic and OpenAI aim to finish post-quantum migration
+  by June 2027; Fortnite launches its 'next era'.
+- **Markets & sport strips (Friday close):** Dow 50,761 -0.8%, S&P 7,297
+  -1.5%, Nasdaq -2.4%, TSMC denies a new $100bn, Trump seeks a $1.5tn
+  defence budget; Chelsea 3-0 Liverpool, Man Utd 3-1 Coventry, Villa 3-3
+  Palace, Brentford 1-1 Man City, Leeds 2-1 Ipswich, Barça 4-1 Celta.
 - **Life:** a dachshund Christmas parade in Zagreb, Fortnite's next era,
   Sudan's community kitchens, Syria's railway study.
 
