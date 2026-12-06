@@ -9,11 +9,11 @@ One newspaper front page summing up Saturday 5 December 2026: **50 stories,
   military firing-squad execution since WWII); Iran claims a US F-16 shot
   down the jet lost near the Strait of Hormuz, and Washington opens a
   friendly-fire probe.
-- **War & security:** Russian attacks kill at least 12 across Ukraine; 29
-  civilians return from occupied territory; the Reko Diq mine attack in
-  Pakistan ends the same day; Saudi Arabia's military response to the
-  Houthis; a tanker attacked near Fujairah; Gaza's flooded displacement
-  camps (40,000 shelters damaged since November).
+- **War & security:** Russian attacks kill at least 12 across Ukraine and
+  target the Dnipro dam; 29 civilians return from occupied territory; the
+  Reko Diq mine attack in Pakistan ends on Dec. 5; Saudi Arabia's military
+  response to the Houthis; a tanker attacked near Fujairah; Gaza's flooded
+  displacement camps (40,000 shelters damaged since November).
 - **Politics & courts:** Mangione asks a judge for no more than 25 years;
   Waltz named press secretary; Brazil's court weighing the Bolsonaro
   sentencing law; the Gambia votes; Belgium's coalition on the edge; the
