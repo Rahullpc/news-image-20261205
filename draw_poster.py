@@ -337,13 +337,13 @@ HERO = [
 ]
 MEDIUM = [
     ("UKRAINE", "KYIV HIT AGAIN",
-     "Russian attacks kill at least 12 across Ukraine; an Oasis mall strike kills 4 and the Dnipro dam is targeted.",
+     "Russian attacks kill at least 12 across Ukraine; the Dnipro dam is targeted.",
      "flame", TEAL),
     ("UKRAINE", "29 CIVILIANS RETURN",
      "Ukraine brings home 29 civilians from occupied territory in the latest return.",
      "check", TEAL),
     ("PAKISTAN", "8 KILLED, 30 HOSTAGES",
-     "Gunmen storm a copper-gold mine camp; the siege ends the same day.",
+     "Gunmen storm a copper-gold mine camp; the siege ends Dec. 5.",
      "mountain", ORANGE),
     ("CHINA", "TUNNEL FIRE KILLS 26",
      "A truck fire in a highway tunnel; the deadliest road disaster of the day.",
@@ -401,7 +401,7 @@ SMALL = [
 STRIPS = [
     ("MARKETS · FRI CLOSE", "DOW 50,761 -0.8%  ·  S&P 7,297 -1.5%  ·  NASDAQ -2.4%  ·  TSMC DENIES NEW $100BN  ·  TRUMP SEEKS $1.5TN DEFENCE"),
     ("SPORT", "CHELSEA 3-0 LIVERPOOL  ·  MAN UTD 3-1 COVENTRY  ·  VILLA 3-3 PALACE  ·  BRENTFORD 1-1 MAN CITY  ·  LEEDS 2-1 IPSWICH  ·  BARCA 4-1 CELTA"),
-    ("ALSO", "NATO INTERCEPTS BACKED  ·  SOUTH CHINA SEA CLASH  ·  PAPUA UNREST  ·  NIGERIA ATTACKS  ·  ESTONIA EYES SHIP CURB  ·  BETHLEHEM CHRISTMAS"),
+    ("ALSO", "NATO INTERCEPTS BACKED  ·  SOUTH CHINA SEA CLASH  ·  PAPUA UNREST  ·  NIGERIA ATTACKS  ·  NUCLEAR BAN REVIEW ENDS  ·  BETHLEHEM CHRISTMAS"),
     ("MORE", "FRANCE PROTESTS  ·  UK COFFIN MARCH  ·  DACHSHUNDS PARADE  ·  MUSK v GATES  ·  BANGLADESH HOSTAGES  ·  WORLD BANK EYES $100BN"),
 ]
 
