@@ -322,7 +322,7 @@ REGION_COLOR = {
     "NEW ZEALAND": GREEN, "BRAZIL": GREEN, "VENEZUELA": GREEN,
     "CUBA": GREEN, "ARGENTINA": GREEN, "GREECE": TEAL, "FRANCE": TEAL,
     "BELGIUM": TEAL, "GERMANY": TEAL, "MEXICO": GREEN, "SUDAN": ORANGE,
-    "SYRIA": RED,
+    "SYRIA": RED, "CANADA": BLUE, "GAMING": PURPLE,
 }
 
 # ---------------------------------------------------------------- data ------
@@ -337,13 +337,13 @@ HERO = [
 ]
 MEDIUM = [
     ("UKRAINE", "KYIV HIT AGAIN",
-     "Russian missiles kill 12 across Ukraine; an Oasis mall strike kills 4 and the Dnipro dam is targeted.",
+     "Russian attacks kill at least 12 across Ukraine; an Oasis mall strike kills 4 and the Dnipro dam is targeted.",
      "flame", TEAL),
-    ("UKRAINE", "42 HELD IN SABOTAGE PROBE",
-     "Ukraine and Poland detain 42 in a sabotage probe; Kyiv blames Russian networks.",
-     "shield", TEAL),
+    ("UKRAINE", "29 CIVILIANS RETURN",
+     "Ukraine brings home 29 civilians from occupied territory in the latest return.",
+     "check", TEAL),
     ("PAKISTAN", "8 KILLED, 30 HOSTAGES",
-     "Gunmen storm a copper-gold mine camp; a rescue effort is under way.",
+     "Gunmen storm a copper-gold mine camp; the siege ends the same day.",
      "mountain", ORANGE),
     ("CHINA", "TUNNEL FIRE KILLS 26",
      "A truck fire in a highway tunnel; the deadliest road disaster of the day.",
@@ -357,12 +357,12 @@ MEDIUM = [
     ("SPACE", "ASTEROID SAMPLED",
      "Tianwen-2 grabs rock from Kamo'oalewa, the smallest body ever sampled; samples due back in 2027.",
      "sample", NAVY),
-    ("TECH", "QWEN4 SHIPS 1M CONTEXT",
-     "Alibaba's Qwen4-35B-A3B ships with 1M-token context; Google's MedGemma 2 goes generally available.",
-     "chip", NAVY),
-    ("TECH", "CLOUDFLARE GOES QUANTUM",
-     "Cloudflare begins its post-quantum migration; Anthropic and OpenAI aim to finish theirs by June 2027.",
+    ("TECH", "AI GOES POST-QUANTUM",
+     "Anthropic and OpenAI aim to finish post-quantum migration by June 2027.",
      "shield", NAVY),
+    ("GAMING", "FORTNITE'S NEXT ERA",
+     "Fortnite launches its 'next era' with a new chapter and live event.",
+     "rocket", PURPLE),
 ]
 SMALL = [
     ("SAUDI ARABIA", "RIYADH HITS BACK",
@@ -370,7 +370,7 @@ SMALL = [
     ("UAE", "TANKER ATTACKED",
      "Tanker fire after a security incident near Fujairah; crew safe.", "ship", RED),
     ("GAZA", "CAMPS FLOODED",
-     "Rain floods displacement camps; 40,000 shelters damaged.", "tent", RED),
+     "Rain floods camps; 40,000 shelters damaged since Nov.", "tent", RED),
     ("THE GAMBIA", "GAMBIA VOTES",
      "Voters choose a president as Barrow seeks a third term.", "ballot", ORANGE),
     ("QATAR", "NO EXIT STRATEGY",
@@ -386,9 +386,9 @@ SMALL = [
     ("VENEZUELA", "CONVOY ATTACKED",
      "Objects thrown at Maria Corina Machado's opposition convoy.", "megaphone", GREEN),
     ("SYRIA", "SYRIA RAIL STUDY",
-     "Syria studies restoring its railway as 3M+ refugees return.", "train", RED),
-    ("MEXICO", "80 LURED TO RUSSIAN ARMY",
-     "Over 80 Mexican men were deceived by Russian recruitment ads.", "flag", GREEN),
+     "Syria studies restoring its railway; 3M+ displaced return.", "train", RED),
+    ("CANADA", "CARNEY WINS PRIZE",
+     "Canada's Mark Carney to receive the Charlemagne Prize for European unity.", "flag", BLUE),
     ("GREECE", "TAX PORTAL DOWN",
      "The government takes its tax portal offline after a cyberattack.", "monitor", TEAL),
     ("FRANCE", "VISAS TO BE HALVED",
@@ -399,10 +399,10 @@ SMALL = [
      "The AfD seeks its first state premier in Saxony-Anhalt.", "flag", TEAL),
 ]
 STRIPS = [
-    ("MARKETS", "DOW 50,761 -0.8%  ·  S&P 7,297 -1.5%  ·  NASDAQ -2.4%  ·  TSMC DENIES NEW $100BN  ·  WEF OFFERS LAGARDE CHAIR"),
+    ("MARKETS · FRI CLOSE", "DOW 50,761 -0.8%  ·  S&P 7,297 -1.5%  ·  NASDAQ -2.4%  ·  TSMC DENIES NEW $100BN  ·  TRUMP SEEKS $1.5TN DEFENCE"),
     ("SPORT", "CHELSEA 3-0 LIVERPOOL  ·  MAN UTD 3-1 COVENTRY  ·  VILLA 3-3 PALACE  ·  BRENTFORD 1-1 MAN CITY  ·  LEEDS 2-1 IPSWICH  ·  BARCA 4-1 CELTA"),
-    ("ALSO", "NATO INTERCEPTS BACKED  ·  SOUTH CHINA SEA CLASH  ·  PAPUA UNREST  ·  NIGERIA ATTACKS  ·  29 CIVILIANS RETURN  ·  BETHLEHEM CHRISTMAS"),
-    ("MORE", "FRANCE PROTESTS  ·  UK COFFIN MARCH  ·  DACHSHUNDS PARADE  ·  FORTNITE'S NEXT ERA  ·  BANGLADESH HOSTAGES  ·  WORLD BANK EYES $100BN"),
+    ("ALSO", "NATO INTERCEPTS BACKED  ·  SOUTH CHINA SEA CLASH  ·  PAPUA UNREST  ·  NIGERIA ATTACKS  ·  ESTONIA EYES SHIP CURB  ·  BETHLEHEM CHRISTMAS"),
+    ("MORE", "FRANCE PROTESTS  ·  UK COFFIN MARCH  ·  DACHSHUNDS PARADE  ·  MUSK v GATES  ·  BANGLADESH HOSTAGES  ·  WORLD BANK EYES $100BN"),
 ]
 
 STORY_COUNT = len(HERO) + len(MEDIUM) + len(SMALL) + sum(
